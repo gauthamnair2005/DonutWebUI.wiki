@@ -4,4 +4,6 @@ This Wiki has all the details, bugs, and news regarding WebUI Upgrades and Updat
 DonutWebUI is the Web version of DonutOS (DonutLinux)
 
 ## Latest
-* Core 2K23 R3
+* ### Introducing Update 1 for WebUI 2K23 R3:
+* Updated User Interface
+* Updates Apps View
