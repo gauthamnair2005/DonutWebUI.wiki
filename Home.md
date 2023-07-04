@@ -4,5 +4,6 @@ This Wiki has all the details, bugs, and news regarding WebUI Upgrades and Updat
 DonutWebUI is the Web version of DonutOS (DonutLinux)
 
 ## Latest
-### Introducing Donut WebUI Harmony 2K23 R4:
-* New UI
+### Introducing Donut WebUIPandalam 2K23 R4:
+* New NavBar icons
+* New Game
