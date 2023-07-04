@@ -11,3 +11,4 @@ A small roadmap of DonutWebUI's upcoming versions
 | Donut WebUI Codename Trivandrum | Update          |
 | 2K24                            | Major Update    |
 | Donut WebUI Codename Turquoise  | Update          |
+| Donut WebUI Codename Cyan       | Update          |
