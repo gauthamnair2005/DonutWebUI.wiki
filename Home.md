@@ -4,6 +4,6 @@ This Wiki has all the details, bugs, and news regarding WebUI Upgrades and Updat
 DonutWebUI is the Web version of DonutOS (DonutLinux)
 
 ## Latest
-### Introducing Donut WebUIPandalam 2K23 R4:
-* New NavBar icons
-* New Game
+### Introducing 2K23 R5 Core System Update:
+* Fixed many bugs
+* Calculator
