@@ -3,7 +3,6 @@ A small roadmap of DonutWebUI's upcoming versions
 
 | Version Name/Codename           | Type            |
 |---------------------------------|-----------------|
-| 2K23 R5                         | Major Update    |
 | Donut WebUI Codename Munnar     | Update          |
 | Donut WebUI Codename Bangalore  | Update          |
 | 2K23 R6                         | Major Update    |
