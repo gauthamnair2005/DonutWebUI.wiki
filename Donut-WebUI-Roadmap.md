@@ -3,7 +3,6 @@ A small roadmap of DonutWebUI's upcoming versions
 
 | Version Name/Codename           | Type            |
 |---------------------------------|-----------------|
-| Donut WebUI Codename Munnar     | Update          |
 | Donut WebUI Codename Bangalore  | Update          |
 | 2K23 R6                         | Major Update    |
 | Donut WebUI Codename Chennai    | Update          |
@@ -11,3 +10,4 @@ A small roadmap of DonutWebUI's upcoming versions
 | 2K24                            | Major Update    |
 | Donut WebUI Codename Turquoise  | Update          |
 | Donut WebUI Codename Cyan       | Update          |
+| 2K24 R2                         | Major Update    |
