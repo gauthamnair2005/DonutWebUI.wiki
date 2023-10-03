@@ -1,5 +1,5 @@
 # Expected Upcoming Features in DonutWebUI
-* Clock App
+* AI (Only with or after NxT Update)
 * Online music service
 * Online video service
 * Maps
